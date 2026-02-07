@@ -1,5 +1,8 @@
 # 💫 About Me:
-👋 Hi, I’m an Android Developer passionate about building clean and scalable mobile apps.
+👋 Hi, I’m an Android Developer passionate about building clean and scalable mobile apps. 
+I enjoy turning ideas into reliable Android experiences using modern architecture and best practices, 
+with a strong focus on performance, maintainability, and clean code.
+
 
 # 💻 Tech Stack:
 ![Android](https://img.shields.io/badge/Android-Development-green)
@@ -18,7 +21,6 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=Fizanaz-sheikh&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->## Hi there 👋
 
 <!--
 **Fizanaz-sheikh/Fizanaz-sheikh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
