@@ -9,7 +9,6 @@ with a strong focus on performance, maintainability, and clean code.
 ![Architecture](https://img.shields.io/badge/Architecture-Android-orange?style=for-the-badge)
 ![MVVM](https://img.shields.io/badge/MVVM-Architecture-FF9800?style=for-the-badge)
 ![Retrofit](https://img.shields.io/badge/Retrofit-Networking-2196F3?style=for-the-badge)
-![Networking](https://img.shields.io/badge/Networking-REST%20APIs-0A66C2?style=for-the-badge)
 ![Room](https://img.shields.io/badge/Room-SQLite-D32F2F?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
 # 📊 GitHub Stats:
